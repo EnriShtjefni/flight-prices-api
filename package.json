@@ -1,0 +1,19 @@
+{
+  "name": "flight-prices-api",
+  "version": "1.0.0",
+  "description": "API to read Ryanair flight prices for a route and date",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "probe": "node scripts/probe.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.22.2",
+    "playwright-core": "^1.61.1"
+  }
+}
